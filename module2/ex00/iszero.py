@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 number = float(input("enter number:"))
 
 if number == 0:
