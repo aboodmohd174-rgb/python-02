@@ -1,3 +1,4 @@
+#!/usr/bin/env python3
 first=float(input("Enter the first number:\n"))
 second=float(input("Enter the second number:\n"))
 result=first*second
